@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.3
+Moved logic about Shot/Sequence hierarchy into a hook.
+
+*Details:*
+Added the hiero_get_shot.py hook to allow for hierarchies other than Sequence/Shot to be easily configured.
+
 # v0.1.2
 Added missing import statements.
 
@@ -20,6 +26,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
