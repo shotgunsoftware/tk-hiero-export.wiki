@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.9
+add Nuke script and plate renders as PublishedFiles and fix version tag
+
+*Details:*
+* Added new task, Shotgun Nuke Project File, which exports the Nuke Script with selected Shotgun Write Nodes and publishes to Shotgun along with the rendered plate, as PublishedFiles. 
+* Added `tk_version` token to Hiero which resolves to Toolkit-formatted version string
+
 # v0.1.8
 Default thumbnail for shots now uses middle frame from the timeline
 
@@ -59,6 +66,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
