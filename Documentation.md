@@ -1,4 +1,18 @@
-This app adds Shotgun awareness to Hiero's export dialog for sequences.
+### Introduction
+
+This app adds Shotgun awareness to Hiero's export dialog for sequences. 
+
+#### Overview Video & Demo
+
+If you're new to Shotgun Toolkit or the Hiero integration, check out the following video which gives a fast-paced overview of what you can do in your pipeline with the Shotgun Toolkit Hiero integration.
+
+If you're already familiar with Toolkit and Hiero, then feel free to continue on to the docs below.
+
+<center>
+<iframe src="https://player.vimeo.com/video/82572226" style="font-size: 1em; line-height: 1.45em;" width="500" height="281" frameborder="0"></iframe>
+</center>
+
+### Shotgun Shot Processor
 
 When this app activates itself it registers a bunch of changes with the Hiero export dialog:
 
