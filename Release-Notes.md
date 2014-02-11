@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.12
+Bug fix for publishing the nuke script and plates on windows.
+
+*Details:*
+Bug fix for publishing the nuke script and plates on windows.
+
 # v0.1.11
 Removed default value for template_version setting
 
@@ -76,6 +82,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
