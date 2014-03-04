@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.15
+Added hook for custom resolvers.
+
+*Details:*
+Merged in the pull request from Sebastian Haas to make it easy to
+register custom resolvers via a setting (for which strings to register) and
+a hook (to resolve them).  Thanks Sebastian!
+
 # v0.1.14
 Fix for using {tk_version} during track building.
 
@@ -95,6 +103,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
