@@ -63,7 +63,7 @@ This app adds a `{tk_version}` token to Hiero which will be replaced by the vers
 There are two new task types registered. 
 
 ##### Shotgun Transcode Images
-This is a subclass of the standard Hiero transcoding task, which will register the results of the transcode in Shotgun.  The registration is implemented as a hook, and the default hook will create a Screening Room compatible Version linked to the Shot for the plate. It also creates a PublishedFile in Shotgun linked to the Shot and the Version.
+This is a subclass of the standard Hiero transcoding task, which will register the results of the transcode as a Publish in Shotgun.  Optionally a Version will also be created in Shotgun.  If a Version is created, then a Quicktime will also be created and uploaded as Screening Room media.
 
 ##### Shotgun Nuke Project File
 This is a subclass of the standard Hiero Nuke script exporter, which registers the resulting Nuke script as a PublishedFile in Shotgun linked to the Shot. The settings allow you to specify which Toolkit-enabled WriteNodes to include in the file on export.
