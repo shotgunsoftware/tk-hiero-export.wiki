@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.16
+Made Version creation as part of the Shotgun Transcode task optional.
+
+*Details:*
+Added a checkbox to the Shotgun Transcode task that controls whether
+a Version is created in Shotgun for the media.  A publish is always created,
+but if the checkbox is unchecked, then no Version is created (and the
+quicktime creation for Screening Room is skipped).
+
 # v0.1.15
 Added hook for custom resolvers.
 
@@ -103,6 +112,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
