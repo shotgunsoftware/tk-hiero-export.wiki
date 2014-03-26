@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.17
+Added a way to associate Publishes and Versions with a Task in Shotgun.
+
+*Details:*
+Added a configuration option so that it is possible to filter for a Task
+in Shotgun that would be created from a Task Template for a shot that
+Hiero sets up.
+
 # v0.1.16
 Made Version creation as part of the Shotgun Transcode task optional.
 
@@ -112,6 +120,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
