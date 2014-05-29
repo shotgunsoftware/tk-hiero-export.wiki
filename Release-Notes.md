@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.21
+Fix for Version/Publish creation using the get_shot hook.  New hook to configure Versions.
+
+*Details:*
+Updated the Version and Publish creation to use the Shot returned from the get_shot
+hook so that it no longer assumes a Sequence/Shot setup.  Added a new hook
+(update_version_data) to allow for extra customization to the Version that gets
+created at the end of a transcode.
+
 # v0.1.20
 allow keywords defined custom_template_fields to validate in Toolkit template paths
 
@@ -129,6 +138,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
