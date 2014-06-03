@@ -59,6 +59,94 @@ Below the Shotgun UI is the standard paths dialog.  There are three items that a
 
 This app adds a `{tk_version}` token to Hiero which will be replaced by the version string, correctly formatted for Shotgun Toolkit.
 
+### Custom Template Fields
+Any tokens you define in the `custom_template_fields` setting that are resolved by the `resolve_custom_strings` hook will automatically be added to Hiero's list of valid replacement tokens and will be considered valid replacements in your Toolkit template paths. 
+
+For example, in your Toolkit `templates.yml` file, say you define a key with the following:
+
+```
+    resolution: 
+        type: str 
+        filter_by: alphanumeric  
+```
+
+In your `project.yml` settings for `tk-hiero-export` you have:
+
+```
+  ...
+  ...
+  tk-hiero:
+    apps:
+      tk-hiero-export:
+        custom_template_fields:
+        - {description: Shot Resolution, keyword: resolution}
+  ...
+  ...
+```
+
+And then you modify the `resolve_custom_strings` hook with something like the following:
+
+```
+# Copyright (c) 2014 Shotgun Software Inc.
+#
+# CONFIDENTIAL AND PROPRIETARY
+#
+# This work is provided "AS IS" and subject to the Shotgun Pipeline Toolkit
+# Source Code License included in this distribution package. See LICENSE.
+# By accessing, using, copying or modifying this work you indicate your
+# agreement to the Shotgun Pipeline Toolkit Source Code License. All rights
+# not expressly granted therein are reserved by Shotgun Software Inc.
+
+from tank import Hook
+
+
+class HieroResolveCustomStrings(Hook):
+    """Translates a keyword string into its resolved value for a given task."""
+
+    RESOLUTION_TOKEN_NAME = "{resolution}"
+
+
+    def execute(self, task, keyword, **kwargs):
+        """
+        """
+
+        self.parent.log_debug("attempting to resolve custom keyword: %s" % keyword)
+        if keyword == self.RESOLUTION_TOKEN_NAME:
+            translated_value = self._clip_resolution_string(task)
+        else:
+            raise RuntimeError("No translation handler found for custom_template_field: %s" % keyword)
+
+        self.parent.log_debug("Custom resolver: %s -> %s" % (keyword, translated_value))
+        return translated_value
+
+
+    # Handle the {resolution_fs} token 
+    def _clip_resolution_string(self, task): 
+        """ returns sequence resolution or task format override""" 
+        width = "" 
+        height = ""
+
+        sequence_format = task._sequence.format()
+
+        width = sequence_format.width() 
+        height = sequence_format.height()
+
+        if "reformat" in task._preset.properties(): 
+            task_reformat_settings = task._preset.properties()["reformat"] 
+            if task_reformat_settings['to_type'] != "None": 
+                width = task_reformat_settings['width'] 
+                height = task_reformat_settings['height']
+
+        return "%sx%s" % (width, height)
+```
+
+You can now not only use the `resolution` token in Hiero but it will validate against any template paths you have defined in Toolkit so you can export to a location like:
+
+```
+    hiero_plate_path: "sequences/{Sequence}/{Shot}/hiero_plates/{resolution}/v{version}/{project}_{Shot}.mov"
+```
+
+
 ### Shotgun Tasks
 There are two new task types registered. 
 
