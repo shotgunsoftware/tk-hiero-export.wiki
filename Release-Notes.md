@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.22
+Bug fix for wrong read source in exported Nuke scripts.
+
+*Details:*
+Bug fix for when the output of the transcode task is selected as a read node
+for the Nuke export.  Before you would end up with the source plates in the read
+node rather than the results of the transcode.  This also updates the default
+resolve_custom_strings hook to use the get_shot hook to pull the Shot information.
+This fixes an error where that hook would error out if the Shot did not yet exist.
+
 # v0.1.21
 Fix for Version/Publish creation using the get_shot hook.  New hook to configure Versions.
 
@@ -138,6 +148,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
