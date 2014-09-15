@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.23
+#25562 Added audio export
+
+*Details:*
+
+Added support for shotgun audio export from Hiero. The exporting is currently done for every clip, and does not combine sequences.
+
+
 # v0.1.22
 Bug fix for wrong read source in exported Nuke scripts.
 
@@ -148,6 +156,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
