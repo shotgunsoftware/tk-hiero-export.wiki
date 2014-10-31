@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.28
+Add a hook to enable custom data to be added to the published files.
+
+*Details:*
+
+Much like the update version data hook, this hook provides a way to add data to the published files that are created by a Hiero export.
+
+
 # v0.1.27
 Fixes wrong data exported from some audio exports
 
@@ -178,6 +186,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
