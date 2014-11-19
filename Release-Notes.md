@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.30
+Way to reset a global cache per-export
+
+*Details:*
+
+The resolve hook is called tons during an export, so expensive resolve results need to be cached. There currently isn't a hook available that run pre-export where that cache could be cleared
+
+
 # v0.1.29
 Fixes an issue with hiero exports with cut length frames
 
@@ -189,6 +197,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
