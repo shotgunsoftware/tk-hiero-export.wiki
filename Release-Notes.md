@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.1.31
 **2015-Sep-21**
 
-
+Updates the `get_shot` hook to accept the task as a first class parameter where previously the task was passed in through kwargs and it wasn't obvious it was available in the hook.
 
 # v0.1.30
 Way to reset a global cache per-export
