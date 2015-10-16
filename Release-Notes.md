@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+Adds support for Hiero 9.0.
+
+Hiero 9.0 support has been added with backwards compatibility maintained for
+previous versions of Hiero. Worth noting is that the UI component of the shot
+processor has been broken out into its own class, which means that the
+interface of the processor object that is provided to the hiero_pre_export hook
+has changed when used in Hiero 9.0+. The interface for previous versions of
+Hiero is unchanged.
+
 # v0.1.31
 **2015-Sep-21**
 
