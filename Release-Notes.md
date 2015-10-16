@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.2.0
 Adds support for Hiero 9.0.
 
-*Details*
+*Details:*
 
 Hiero 9.0 support has been added with backwards compatibility maintained for
 previous versions of Hiero. Worth noting is that the UI component of the shot
