@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.3.3
 **2016-Mar-25**
 
-fixes Windows error removing temp thumbnail
+Fixes Windows error removing temp thumbnail
 
 *Details:*
 
