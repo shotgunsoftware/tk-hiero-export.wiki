@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.3
+**2016-Mar-25**
+
+fixes Windows error removing temp thumbnail
+
+*Details:*
+
+Windows occasionally holds on to the temporary thumbnail file longer than it needs to which can cause an error when we try and remove it after uploading it to Shotgun: 
+
+```
+\[Error 32\] The process cannot access the file because it is being used by another process.
+```
+This fix catches the error and waits 1 second for the process to let go of the file before trying again. If for some reason the file still cannot be removed, we raise the exception.
+
+
 # v0.3.2
 **2016-Mar-03**
 
@@ -237,6 +252,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
