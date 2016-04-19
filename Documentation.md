@@ -177,7 +177,41 @@ Each shot will run a ShotgunShotUpdater tasks that is responsible for creating t
 </center>
 
 ### Sequence and Shot updates in Shotgun
-The name of the Hiero sequence will be used for the sequence name, and the shots will have their cut info filled in (Cut Order, Head In, Cut In, Cut Out, Tail Out, Cut Duration, and Working Duration).  In addition if poster frames were selected for the sequence or the items that make up the shot, they will be uploaded as the thumbnails for the shots.
+The name of the Hiero sequence will be used for the sequence name, and the
+shots will have their cut info filled in (Cut Order, Head In, Cut In, Cut Out,
+Tail Out, Cut Duration, and Working Duration).  In addition if poster frames
+were selected for the sequence or the items that make up the shot, they will be
+uploaded as the thumbnails for the shots.
+
+If your workflow uses an entity other than **Sequence** as the shot parent
+(like **Episode**), then you can override the `get_shot_parent` method in the
+`hook_get_shot` hook. The default implementation creates (if necessary) and
+returns a **Sequence**. 
+
+### Cut Schema Support
+If your Shotgun site supports the Cuts schema (v6.3.13 or later), then this app
+will automatically generate a **Cut** with corresponding **CutItems** in
+Shotgun.  The **Cut** entity corresponds to the Hiero sequence and the
+**CutItems** correspond to the items in the sequence. The **Cut** will be
+linked to the parent entity (**Sequence** by default) as returned by the
+`get_shot_parent` method in the `hook_get_shot` hook. The **CutItems** will be
+associated with a **Shot** entity and linked to the reviewable **Version**
+created during the export. After exporting, the **Cut** will be playable in the
+**Media** tab in Shotgun and in **RV**. 
+
+All of the meta data associated with the **Cut** and **CutItem** entities is
+inferred from Hiero except the *Cut Type* field which can be specified in the
+export UI.
+
+<center>
+<img alt='Cut Type' src='images/cut_type.png' class='drop-shadow'>
+</center>
+
+The value here will show up in the **Type** field of the **Cut**.
+
+It should be noted that the Cut schema is not supported when either of the
+Collate options are selected, and creation of **Cut** and **CutItem** entries
+will be skipped. 
 
 ### Alternate Shot Hierarchies
 For studios that don't work in the standard Sequence > Shot hierarchy, but  perhaps use Episodes and/or Scenes,  there is a hook `hiero_get_shot` that allows you to configure the app to work with whatever Shot hierarchy is in use at your studio. 
