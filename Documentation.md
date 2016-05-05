@@ -189,7 +189,7 @@ If your workflow uses an entity other than **Sequence** as the shot parent
 returns a **Sequence**. 
 
 ### Cut Schema Support
-If your Shotgun site supports the Cuts schema (v6.3.13 or later), then this app
+If your Shotgun site supports the Cuts schema (v7.0.0 or later), then this app
 will automatically generate a **Cut** with corresponding **CutItems** in
 Shotgun.  The **Cut** entity corresponds to the Hiero sequence and the
 **CutItems** correspond to the items in the sequence. The **Cut** will be
@@ -212,6 +212,8 @@ The value here will show up in the **Type** field of the **Cut**.
 It should be noted that the Cut schema is not supported when either of the
 Collate options are selected, and creation of **Cut** and **CutItem** entries
 will be skipped. 
+
+In addition, the Cut schema does not handle retimed clips. A debug warning will be logged when exporting retimed clips.
 
 ### Alternate Shot Hierarchies
 For studios that don't work in the standard Sequence > Shot hierarchy, but  perhaps use Episodes and/or Scenes,  there is a hook `hiero_get_shot` that allows you to configure the app to work with whatever Shot hierarchy is in use at your studio. 
