@@ -6,26 +6,6 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.3.19
 **2016-Aug-15**
 
-
-
-# v0.3.18
-**2016-Aug-13**
-
-Shot cut fields now properly updating to account for custom start frame
-
-# v0.3.17
-**2016-Aug-12**
-
-Account for custom start frame for Shot entity cut in/out on clip length exports
-
-# v0.3.16
-**2016-Aug-11**
-
-Properly update Shot entity cut fields when using the clip length export option
-
-# v0.3.15
-**2016-Aug-10**
-
 Properly update Shot entity cut fields when using the clip length export option
 
 # v0.3.14
