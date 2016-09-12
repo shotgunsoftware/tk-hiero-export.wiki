@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.21
+**2016-Sep-12**
+
+Fix for head tail values on Shot entity using cut length option
+
 # v0.3.20
 **2016-Sep-08**
 
@@ -317,6 +322,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
