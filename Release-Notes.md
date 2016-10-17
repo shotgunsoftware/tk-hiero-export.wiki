@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.27
+**2016-Oct-17**
+
+Ensure return fields are supplied to shot creation in get shot hook
+
 # v0.3.26
 **2016-Sep-28**
 
@@ -347,6 +352,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
