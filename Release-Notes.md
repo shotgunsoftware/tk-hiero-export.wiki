@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.0
+**2017-Feb-09**
+
+Fixes broken export dialog UI/layout in Hiero 10.5v1
+
 # v0.3.32
 **2016-Nov-14**
 
@@ -377,6 +382,8 @@ Initial version.
 
 # v0.0.0
 Version Placeholder.
+
+
 
 
 
