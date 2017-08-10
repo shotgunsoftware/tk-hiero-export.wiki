@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.4.2
 **2017-Aug-09**
 
-Compatibility with Hiero 11.
+Compatibility with Hiero/Nuke Studio 11.
 
 # v0.4.1
 **2017-Feb-10**
