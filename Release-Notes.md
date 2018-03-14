@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.0
+**2018-Mar-14**
+
+Customizable export UI, plus additional hook methods for Shot/Cut updating.
+
+*Details:*
+
+Provides hook methods for building custom widgets for each processor we provide, plus allows for custom preset properties to be created, and those properties then being used to set/initialize the custom widgets. In addition, to meet the workflow requirements outlined by clients, additional hook methods have been added to allow for customization of if/how Shots, Cuts, and CutItems are created/updated during the export process.
+
 # v0.4.3
 **2017-Aug-19**
 
