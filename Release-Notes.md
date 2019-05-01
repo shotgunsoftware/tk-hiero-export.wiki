@@ -6,11 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.5.3
 **2019-Apr-30**
 
-Bug fix for Sg write node parenting on exported scripts.
+Bug fix for SG write node parenting on exported scripts.
 
 *Details:*
 
-Previous to this fix, if you attempted to export a nuke script and include SG write nodes, it would add the write node placeholders to the script, but they wouldn't be correctly linked up to the main hierarchy. Now with the fix they correctly parent before the viewer node.
+Previous to this fix, if you attempted to export a nuke script and include SG write nodes, it would add the write node placeholders to the script, but they wouldn't be correctly linked up to the main hierarchy. Now with the fix, they correctly parent before the viewer node.
 
 # v0.5.2
 **2019-Apr-01**
