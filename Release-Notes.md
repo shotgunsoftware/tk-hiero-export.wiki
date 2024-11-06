@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.8.1
+**2024-Nov-6**
+
+Replace outdated getargspec function and prepare it to Python 3.11
+
 # v0.8.0
 **2024-Mar-26**
 
